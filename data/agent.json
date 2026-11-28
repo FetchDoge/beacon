@@ -1,14 +1,14 @@
 {
-  "run_id": "20261127T215640Z",
-  "started_utc": "2026-11-27T21:56:40.874696+00:00",
-  "finished_utc": "2026-11-27T21:56:47.158761+00:00",
+  "run_id": "20261128T205404Z",
+  "started_utc": "2026-11-28T20:54:04.179504+00:00",
+  "finished_utc": "2026-11-28T20:54:05.627916+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": [
     {
       "step": "reverify",
       "rc": 0,
-      "note": "  [mitacs-accelerate] skip — checked 2d ago, cadence 7d |   [enmax-amplifier] skip — checked 28d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=11 events=0"
+      "note": "  [ieg-sred] skip — checked 3d ago, cadence 7d |   [mitacs-accelerate] skip — checked 3d ago, cadence 7d |   [enmax-amplifier] skip — checked 29d ago, cadence 30d | RESULT: flips=0 concerns=0 primary_verified=0 skipped=13 events=0"
     },
     {
       "step": "match",
@@ -33,12 +33,12 @@
     {
       "step": "alerts",
       "rc": 0,
-      "note": "Beacon alerts — 13 programs · 2026-11-27 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=1 {'discovery': 1}"
+      "note": "Beacon alerts — 13 programs · 2026-11-28 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=1 {'discovery': 1}"
     },
     {
       "step": "embed",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (144796 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (125346 bytes) | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (144678 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (125228 bytes) | RESULT: PASS"
     },
     {
       "step": "check",
@@ -48,7 +48,7 @@
   ],
   "summary": {
     "programs_total": 13,
-    "checked": 2,
+    "checked": 0,
     "flips": 0,
     "alerts_active": 1,
     "discovery_candidates": 69
