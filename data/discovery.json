@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "sources_checked": 3,
   "candidates": [
     {
@@ -620,6 +620,24 @@
       "discovery_source": "Alberta.ca — Small Business Resources",
       "snippet": "-C49B-A168BDD655F2A1ED\">Enhancing emergency response across Alberta November 25, 2026 Probationary licence issued to child-care program November 25, 2026",
       "discovered": "2026-11-26",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Sustainable Growth and Adoption Program (SGAP)",
+      "url": "https://www.ayming.ca/grants/grants-finder/funding-alert-sustainable-growth-and-adoption-program-sgap/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "g.ca/wp-content/uploads/sites/6/2025/11/Sustainable-Growth-and-Adoption-Program-SGAP-150x150.jpg 150w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/11/Sustainable-Growth-and-Adoption-Program-SGAP-132x132.jpg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Sustain",
+      "discovered": "2026-12-01",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "The SCAP-Ontario Dairy Modernization Initiative (ODMI)",
+      "url": "https://www.ayming.ca/grants/grants-finder/funding-alert-the-dairy-processing-modernization-initiative/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "ge/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MzIgNDE2Jz48L3N2Zz4=\" data-breeze=\"https://www.ayming.ca/wp-content/uploads/sites/6/2025/11/dairy-processing-worker-532x416.jpg\" decoding=\"async\" width=\"532\" height=\"416\" alt=\"\" /> The SCAP-",
+      "discovered": "2026-12-01",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
