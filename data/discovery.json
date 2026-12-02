@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "sources_checked": 3,
   "candidates": [
     {
@@ -638,6 +638,78 @@
       "discovery_source": "Ayming Canada — Government Funding Programs",
       "snippet": "ge/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MzIgNDE2Jz48L3N2Zz4=\" data-breeze=\"https://www.ayming.ca/wp-content/uploads/sites/6/2025/11/dairy-processing-worker-532x416.jpg\" decoding=\"async\" width=\"532\" height=\"416\" alt=\"\" /> The SCAP-",
       "discovered": "2026-12-01",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "South Western Ontario Development Fund (SWODF)",
+      "url": "https://www.ayming.ca/grants/grants-finder/south-western-ontario-development-fund-swodf/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> South W",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Critical Minerals Innovation Fund (CMIF Ontario)",
+      "url": "https://www.ayming.ca/grants/grants-finder/critical-minerals-innovation-fund-cmif-ontario/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Critica",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Technology Development and Smart Farm Networks Program",
+      "url": "https://www.ayming.ca/grants/grants-finder/technology-development-and-smart-farm-networks-program/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Technol",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "PrairiesCan – Regional Defence Investment Initiative (RDII)",
+      "url": "https://www.ayming.ca/grants/grants-finder/prairiescan-regional-defence-investment-initiative-rdii/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Prairie",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Protect Ontario Financing Program",
+      "url": "https://www.ayming.ca/grants/grants-finder/protect-ontario-financing-program/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Protect",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "CED Quebec – Regional Tariff Response Initiative (RTRI)",
+      "url": "https://www.ayming.ca/grants/grants-finder/ced-quebec-regional-tariff-response-initiative-rtri/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> CED Que",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Emergency Assistance Program for SMEs – Customs Tariffs (PAUPME)",
+      "url": "https://www.ayming.ca/grants/grants-finder/emergency-assistance-program-for-smes-customs-tariffs-paupme/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Emergen",
+      "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Offensive Fund for Economic Capacity Building (FORCE)",
+      "url": "https://www.ayming.ca/grants/grants-finder/offensive-fund-for-economic-capacity-building-force/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Offensi",
+      "discovered": "2026-12-02",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
