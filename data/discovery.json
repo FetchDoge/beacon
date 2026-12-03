@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "sources_checked": 3,
   "candidates": [
     {
@@ -710,6 +710,24 @@
       "discovery_source": "Ayming Canada — Government Funding Programs",
       "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Offensi",
       "discovered": "2026-12-02",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Ayming Canada Partners with BIOTECanada on Life Sciences Funding",
+      "url": "https://www.ayming.ca/latest/expert-opinion/ayming-biotecanada-insights-life-sciences-funding/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "Ayming Canada Partners with BIOTECanada on Life Sciences Funding",
+      "discovered": "2026-12-03",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Probationary licence issued to child-care program",
+      "url": "https://www.alberta.ca/announcements.cfm?xID=9823131BEF176-EAFC-D09E-2B18A6ACE1CB060F",
+      "discovery_source": "Alberta.ca — Small Business Resources",
+      "snippet": "F53-7EA70E1B6E4FD956\">ASIRT releases reports on five completed cases December 2, 2026 Probationary licence issued to child-care program December 2, 2026",
+      "discovered": "2026-12-03",
       "tier": "UNKNOWN",
       "status": "candidate"
     }

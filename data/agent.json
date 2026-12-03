@@ -1,14 +1,14 @@
 {
-  "run_id": "20261202T114638Z",
-  "started_utc": "2026-12-02T11:46:38.641404+00:00",
-  "finished_utc": "2026-12-02T11:46:42.128189+00:00",
+  "run_id": "20261203T155044Z",
+  "started_utc": "2026-12-03T15:50:44.182716+00:00",
+  "finished_utc": "2026-12-03T15:50:49.823631+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": [
     {
       "step": "reverify",
       "rc": 0,
-      "note": "    ok HTTP 200 · HTTP 200 (no status keyword — keep current) · checked=2026-12-02 tier=INFERRED |   [enmax-amplifier] skip — checked 3d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=1 skipped=6 events=0"
+      "note": "  [mitacs-accelerate] skip — checked 1d ago, cadence 7d |   [enmax-amplifier] skip — checked 4d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=12 events=0"
     },
     {
       "step": "match",
@@ -28,30 +28,30 @@
     {
       "step": "discover",
       "rc": 0,
-      "note": "  [Alberta.ca — Small Business Resources] fetch https://www.alberta.ca/small-business-resources… |     HTTP 200 · 0 new candidate(s) | Wrote /home/runner/work/beacon/beacon/data/discovery.json | RESULT: PASS · sources=3 new_candidates=8 total_candidates=79"
+      "note": "  [Alberta.ca — Small Business Resources] fetch https://www.alberta.ca/small-business-resources… |     HTTP 200 · 1 new candidate(s) | Wrote /home/runner/work/beacon/beacon/data/discovery.json | RESULT: PASS · sources=3 new_candidates=2 total_candidates=81"
     },
     {
       "step": "alerts",
       "rc": 0,
-      "note": "Beacon alerts — 13 programs · 2026-12-02 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=1 active=3 {'discovery': 3} |   NEW [discovery] queue: 8 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source bef"
+      "note": "Beacon alerts — 13 programs · 2026-12-03 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=1 active=3 {'discovery': 3} |   NEW [discovery] queue: 2 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source bef"
     },
     {
       "step": "embed",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (152602 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (133152 bytes) | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (154216 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (134766 bytes) | RESULT: PASS"
     },
     {
       "step": "check",
       "rc": 0,
-      "note": "Beacon check — 13 programs, generated 2026-12-02 | Status: closed=1, open=11, paused=1 | RESULT: PASS"
+      "note": "Beacon check — 13 programs, generated 2026-12-03 | Status: closed=1, open=11, paused=1 | RESULT: PASS"
     }
   ],
   "summary": {
     "programs_total": 13,
-    "checked": 7,
+    "checked": 1,
     "flips": 0,
     "alerts_active": 3,
-    "discovery_candidates": 79
+    "discovery_candidates": 81
   },
   "schedule": "daily via .github/workflows/agent.yml (13:17 UTC); manual: python3 scripts/agent.py",
   "note": "Autonomous loop receipt. reverify respects per-program check_cadence_days; flips and alert crossings are appended to data/ledger.jsonl with evidence."
