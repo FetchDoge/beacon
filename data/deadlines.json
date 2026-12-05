@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "items": [
     {
       "id": "ai-rnd-associates",
@@ -37,7 +37,7 @@
       "status": "open",
       "deadline": "Apr 2026 – Mar 2029",
       "deadline_date": "2029-03-31",
-      "days_until": 848,
+      "days_until": 847,
       "urgency": "later",
       "tier": "VERIFIED"
     },
@@ -97,7 +97,7 @@
       "status": "open",
       "deadline": "To Dec 31, 2028",
       "deadline_date": "2028-12-31",
-      "days_until": 758,
+      "days_until": 757,
       "urgency": "later",
       "tier": "INFERRED"
     },
