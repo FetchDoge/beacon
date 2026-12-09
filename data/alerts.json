@@ -1,15 +1,6 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "active": [
-    {
-      "id": "discovery:queue:2026-12-02",
-      "kind": "discovery",
-      "program_id": "queue",
-      "message": "8 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source before tracking.",
-      "raised": "2026-12-02",
-      "tier": "UNKNOWN",
-      "resolved": null
-    },
     {
       "id": "discovery:queue:2026-12-03",
       "kind": "discovery",
@@ -21,6 +12,15 @@
     }
   ],
   "resolved": [
+    {
+      "id": "discovery:queue:2026-12-02",
+      "kind": "discovery",
+      "program_id": "queue",
+      "message": "8 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source before tracking.",
+      "raised": "2026-12-02",
+      "tier": "UNKNOWN",
+      "resolved": "2026-12-09"
+    },
     {
       "id": "discovery:queue:2026-12-01",
       "kind": "discovery",
