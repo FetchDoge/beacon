@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "snapshots": [
     {
       "program_id": "ai-rnd-associates",
@@ -78,6 +78,12 @@
       "history": [
         {
           "date": "2026-10-14",
+          "event": "Re-check concern: http_403: HTTP 403 (non-success — no status change) (status held at paused)",
+          "tier": "INFERRED",
+          "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
+        },
+        {
+          "date": "2026-12-10",
           "event": "Re-check concern: http_403: HTTP 403 (non-success — no status change) (status held at paused)",
           "tier": "INFERRED",
           "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
@@ -191,28 +197,28 @@
           "fact": "Status: open (since 2026-08-31)",
           "source_name": "Innovate Calgary via press (secondary)",
           "source_url": "https://www.europesays.com/canada/190129/",
-          "checked": "2026-12-03",
+          "checked": "2026-12-10",
           "tier": "INFERRED"
         },
         {
           "fact": "Deadline: Open — new portal",
           "source_name": "Innovate Calgary via press (secondary)",
           "source_url": "https://www.europesays.com/canada/190129/",
-          "checked": "2026-12-03",
+          "checked": "2026-12-10",
           "tier": "INFERRED"
         },
         {
           "fact": "Amount: IP strategy funding (streams vary)",
           "source_name": "Innovate Calgary via press (secondary)",
           "source_url": "https://www.europesays.com/canada/190129/",
-          "checked": "2026-12-03",
+          "checked": "2026-12-10",
           "tier": "INFERRED"
         },
         {
           "fact": "Eligibility (2 criteria listed)",
           "source_name": "Innovate Calgary via press (secondary)",
           "source_url": "https://www.europesays.com/canada/190129/",
-          "checked": "2026-12-03",
+          "checked": "2026-12-10",
           "tier": "INFERRED"
         }
       ],

@@ -1,14 +1,14 @@
 {
-  "run_id": "20261209T000339Z",
-  "started_utc": "2026-12-09T00:03:39.789577+00:00",
-  "finished_utc": "2026-12-09T00:03:43.601256+00:00",
+  "run_id": "20261210T040642Z",
+  "started_utc": "2026-12-10T04:06:42.202219+00:00",
+  "finished_utc": "2026-12-10T04:06:44.375771+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": [
     {
       "step": "reverify",
       "rc": 0,
-      "note": "    ok HTTP 200 · HTTP 200 (no status keyword — keep current) · checked=2026-12-09 tier=INFERRED |   [enmax-amplifier] skip — checked 10d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=1 skipped=5 events=0"
+      "note": "  [mitacs-accelerate] skip — checked 1d ago, cadence 7d |   [enmax-amplifier] skip — checked 11d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=1 primary_verified=0 skipped=11 events=1"
     },
     {
       "step": "match",
@@ -23,7 +23,7 @@
     {
       "step": "evidence",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/data/evidence.json: 13 snapshots, 52 facts, 9 history events | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/data/evidence.json: 13 snapshots, 52 facts, 10 history events | RESULT: PASS"
     },
     {
       "step": "discover",
@@ -33,24 +33,24 @@
     {
       "step": "alerts",
       "rc": 0,
-      "note": "Beacon alerts — 13 programs · 2026-12-09 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=1 {'discovery': 1}"
+      "note": "Beacon alerts — 13 programs · 2026-12-10 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=0 {}"
     },
     {
       "step": "embed",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (154064 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (134614 bytes) | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (154750 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (135300 bytes) | RESULT: PASS"
     },
     {
       "step": "check",
       "rc": 0,
-      "note": "Beacon check — 13 programs, generated 2026-12-09 | Status: closed=1, open=11, paused=1 | RESULT: PASS"
+      "note": "Beacon check — 13 programs, generated 2026-12-10 | Status: closed=1, open=11, paused=1 | RESULT: PASS"
     }
   ],
   "summary": {
     "programs_total": 13,
-    "checked": 8,
+    "checked": 1,
     "flips": 0,
-    "alerts_active": 1,
+    "alerts_active": 0,
     "discovery_candidates": 81
   },
   "schedule": "daily via .github/workflows/agent.yml (13:17 UTC); manual: python3 scripts/agent.py",
