@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "sources_checked": 3,
   "candidates": [
     {
@@ -728,6 +728,24 @@
       "discovery_source": "Alberta.ca — Small Business Resources",
       "snippet": "F53-7EA70E1B6E4FD956\">ASIRT releases reports on five completed cases December 2, 2026 Probationary licence issued to child-care program December 2, 2026",
       "discovered": "2026-12-03",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Bill C-39 and critical minerals: what faster project approvals mean for mining and exploration funding",
+      "url": "https://www.ayming.ca/latest/expert-opinion/bill-c-39-critical-minerals-funding/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "_search-title\">Trending Bill C-39 and critical minerals: what faster project approvals mean for mining and exploration funding",
+      "discovered": "2026-12-11",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Agri-food Trade Resilience Fund (Ontario)",
+      "url": "https://www.ayming.ca/grants/grants-finder/agri-food-trade-resilience-fund-ontario/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": ".webp 1096w, https://www.ayming.ca/wp-content/smush-webp/sites/6/2026/12/AdobeStock_730716614-698x698.jpeg.webp 698w, https://www.ayming.ca/wp-content/smush-webp/sites/6/2026/12/AdobeStock_730716614-132x132.jpeg.webp 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Agri-fo",
+      "discovered": "2026-12-11",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
