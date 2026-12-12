@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "snapshots": [
     {
       "program_id": "ai-rnd-associates",
@@ -90,6 +90,12 @@
         },
         {
           "date": "2026-12-11",
+          "event": "Re-check concern: http_403: HTTP 403 (non-success — no status change) (status held at paused)",
+          "tier": "INFERRED",
+          "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
+        },
+        {
+          "date": "2026-12-12",
           "event": "Re-check concern: http_403: HTTP 403 (non-success — no status change) (status held at paused)",
           "tier": "INFERRED",
           "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
