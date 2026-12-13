@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "snapshots": [
     {
       "program_id": "ai-rnd-associates",
@@ -47,31 +47,31 @@
       "program_name": "Alberta Digital Traction Program",
       "facts": [
         {
-          "fact": "Status: paused (since 2026-05-29)",
+          "fact": "Status: closed (since 2026-12-13)",
           "source_name": "Alberta Business Grants (secondary)",
           "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
-          "checked": "2026-11-26",
+          "checked": "2026-12-13",
           "tier": "INFERRED"
         },
         {
           "fact": "Deadline: Halted — no intake",
           "source_name": "Alberta Business Grants (secondary)",
           "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
-          "checked": "2026-11-26",
+          "checked": "2026-12-13",
           "tier": "INFERRED"
         },
         {
           "fact": "Amount: Up to $50,000 (non-dilutive)",
           "source_name": "Alberta Business Grants (secondary)",
           "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
-          "checked": "2026-11-26",
+          "checked": "2026-12-13",
           "tier": "INFERRED"
         },
         {
           "fact": "Eligibility (4 criteria listed)",
           "source_name": "Alberta Business Grants (secondary)",
           "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
-          "checked": "2026-11-26",
+          "checked": "2026-12-13",
           "tier": "INFERRED"
         }
       ],
@@ -97,6 +97,12 @@
         {
           "date": "2026-12-12",
           "event": "Re-check concern: http_403: HTTP 403 (non-success — no status change) (status held at paused)",
+          "tier": "INFERRED",
+          "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "Status changed: paused → closed",
           "tier": "INFERRED",
           "evidence_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/"
         }

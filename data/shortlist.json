@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "profile": {
     "identity": "unincorporated independent builder",
     "location": "Calgary AB",
@@ -157,17 +157,17 @@
     {
       "id": "ai-digital-traction",
       "name": "Alberta Digital Traction Program",
-      "status": "paused",
+      "status": "closed",
       "requires_incorporation": true,
       "region": "Alberta",
       "type": "grant",
       "amount": "Up to $50,000 (non-dilutive)",
       "tier": "INFERRED",
-      "checked": "2026-11-26",
+      "checked": "2026-12-13",
       "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
       "verdict": "not-for-him",
       "unblock": null,
-      "reason": "Intake halted — no application path until the pause lifts."
+      "reason": "Cycle closed / award already made — watch next intake."
     },
     {
       "id": "irap-di-assist",
@@ -257,17 +257,17 @@
     {
       "id": "ai-digital-traction",
       "name": "Alberta Digital Traction Program",
-      "status": "paused",
+      "status": "closed",
       "requires_incorporation": true,
       "region": "Alberta",
       "type": "grant",
       "amount": "Up to $50,000 (non-dilutive)",
       "tier": "INFERRED",
-      "checked": "2026-11-26",
+      "checked": "2026-12-13",
       "source_url": "https://albertabusinessgrants.ca/grants/alberta-digital-traction-program-%E2%94%82alberta-innovates/",
       "verdict": "not-for-him",
       "unblock": null,
-      "reason": "Intake halted — no application path until the pause lifts."
+      "reason": "Cycle closed / award already made — watch next intake."
     },
     {
       "id": "ai-vouchers",
