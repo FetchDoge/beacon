@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "sources_checked": 3,
   "candidates": [
     {
@@ -746,6 +746,15 @@
       "discovery_source": "Ayming Canada — Government Funding Programs",
       "snippet": ".webp 1096w, https://www.ayming.ca/wp-content/smush-webp/sites/6/2026/12/AdobeStock_730716614-698x698.jpeg.webp 698w, https://www.ayming.ca/wp-content/smush-webp/sites/6/2026/12/AdobeStock_730716614-132x132.jpeg.webp 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Agri-fo",
       "discovered": "2026-12-11",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Regional Artificial Intelligence Initiative (RAII)",
+      "url": "https://www.ayming.ca/grants/grants-finder/regional-artificial-intelligence-initiative-raii/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "Intelligence-Initiative-RAII-Adoption-Pillar-2-grants-150x150.jpeg 150w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/11/Regional-Artificial-Intelligence-Initiative-RAII-Adoption-Pillar-2-grants-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Regiona",
+      "discovered": "2026-12-16",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
