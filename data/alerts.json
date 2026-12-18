@@ -1,15 +1,6 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "active": [
-    {
-      "id": "discovery:queue:2026-12-11",
-      "kind": "discovery",
-      "program_id": "queue",
-      "message": "2 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source before tracking.",
-      "raised": "2026-12-11",
-      "tier": "UNKNOWN",
-      "resolved": null
-    },
     {
       "id": "status_flip:ai-digital-traction:paused-closed-2026-12-13",
       "kind": "status_flip",
@@ -27,9 +18,27 @@
       "raised": "2026-12-16",
       "tier": "UNKNOWN",
       "resolved": null
+    },
+    {
+      "id": "discovery:queue:2026-12-18",
+      "kind": "discovery",
+      "program_id": "queue",
+      "message": "1 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source before tracking.",
+      "raised": "2026-12-18",
+      "tier": "UNKNOWN",
+      "resolved": null
     }
   ],
   "resolved": [
+    {
+      "id": "discovery:queue:2026-12-11",
+      "kind": "discovery",
+      "program_id": "queue",
+      "message": "2 new UNVERIFIED candidate(s) in the discovery queue — verify against a primary source before tracking.",
+      "raised": "2026-12-11",
+      "tier": "UNKNOWN",
+      "resolved": "2026-12-18"
+    },
     {
       "id": "discovery:queue:2026-12-03",
       "kind": "discovery",
