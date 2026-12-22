@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "sources_checked": 3,
   "candidates": [
     {
@@ -764,6 +764,15 @@
       "discovery_source": "Ayming Canada — Government Funding Programs",
       "snippet": "_search-title\">Trending Economic Security Compliance: What Funding Applicants Need to Know",
       "discovered": "2026-12-18",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Probationary licence issued to child-care program",
+      "url": "https://www.alberta.ca/announcements.cfm?xID=9832603215B0F-AC36-E094-0EAF6FA6FF8680D9",
+      "discovery_source": "Alberta.ca — Small Business Resources",
+      "snippet": "December 21, 2026 Probationary licence issued to child-care program December 21, 2026",
+      "discovered": "2026-12-22",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
