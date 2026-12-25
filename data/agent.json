@@ -1,14 +1,14 @@
 {
-  "run_id": "20261224T193014Z",
-  "started_utc": "2026-12-24T19:30:14.715217+00:00",
-  "finished_utc": "2026-12-24T19:30:17.323246+00:00",
+  "run_id": "20261225T191758Z",
+  "started_utc": "2026-12-25T19:17:58.171116+00:00",
+  "finished_utc": "2026-12-25T19:18:04.257589+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": [
     {
       "step": "reverify",
       "rc": 0,
-      "note": "  [mitacs-accelerate] skip — checked 1d ago, cadence 7d |   [enmax-amplifier] skip — checked 25d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=12 events=0"
+      "note": "  [mitacs-accelerate] skip — checked 2d ago, cadence 7d |   [enmax-amplifier] skip — checked 26d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=11 events=0"
     },
     {
       "step": "match",
@@ -33,24 +33,24 @@
     {
       "step": "alerts",
       "rc": 0,
-      "note": "Beacon alerts — 13 programs · 2026-12-24 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=3 {'status_flip': 1, 'discovery': 2}"
+      "note": "Beacon alerts — 13 programs · 2026-12-25 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=2 {'status_flip': 1, 'discovery': 1}"
     },
     {
       "step": "embed",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (162705 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (143255 bytes) | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (162673 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (143223 bytes) | RESULT: PASS"
     },
     {
       "step": "check",
       "rc": 0,
-      "note": "Beacon check — 13 programs, generated 2026-12-24 | Status: closed=2, open=11 | RESULT: PASS"
+      "note": "Beacon check — 13 programs, generated 2026-12-25 | Status: closed=2, open=11 | RESULT: PASS"
     }
   ],
   "summary": {
     "programs_total": 13,
-    "checked": 1,
+    "checked": 2,
     "flips": 0,
-    "alerts_active": 3,
+    "alerts_active": 2,
     "discovery_candidates": 86
   },
   "schedule": "daily via .github/workflows/agent.yml (13:17 UTC); manual: python3 scripts/agent.py",
