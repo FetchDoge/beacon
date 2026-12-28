@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "sources_checked": 3,
   "candidates": [
     {
@@ -773,6 +773,15 @@
       "discovery_source": "Alberta.ca — Small Business Resources",
       "snippet": "December 21, 2026 Probationary licence issued to child-care program December 21, 2026",
       "discovered": "2026-12-22",
+      "tier": "UNKNOWN",
+      "status": "candidate"
+    },
+    {
+      "name_guess": "Technology Demonstration Program (TDP)",
+      "url": "https://www.ayming.ca/grants/grants-finder/technology-demonstration-program-tdp/",
+      "discovery_source": "Ayming Canada — Government Funding Programs",
+      "snippet": "yming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-698x698.jpeg 698w, https://www.ayming.ca/wp-content/uploads/sites/6/2025/10/Service-Finance-Tax-AdobeStock_1675760545-132x132.jpeg 132w\" data-brsizes=\"(max-width: 532px) 100vw, 532px\" /> Technol",
+      "discovered": "2026-12-28",
       "tier": "UNKNOWN",
       "status": "candidate"
     }
