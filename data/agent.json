@@ -1,14 +1,14 @@
 {
-  "run_id": "20261231T203052Z",
-  "started_utc": "2026-12-31T20:30:52.011896+00:00",
-  "finished_utc": "2026-12-31T20:30:54.438529+00:00",
+  "run_id": "20270101T205053Z",
+  "started_utc": "2027-01-01T20:50:53.896264+00:00",
+  "finished_utc": "2027-01-01T20:50:59.517600+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": [
     {
       "step": "reverify",
       "rc": 0,
-      "note": "  [mitacs-accelerate] skip — checked 1d ago, cadence 7d |   [enmax-amplifier] skip — checked 2d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=12 events=0"
+      "note": "  [mitacs-accelerate] skip — checked 2d ago, cadence 7d |   [enmax-amplifier] skip — checked 3d ago, cadence 30d | Wrote /home/runner/work/beacon/beacon/data/programs.json | RESULT: flips=0 concerns=0 primary_verified=0 skipped=11 events=0"
     },
     {
       "step": "match",
@@ -33,22 +33,22 @@
     {
       "step": "alerts",
       "rc": 0,
-      "note": "Beacon alerts — 13 programs · 2026-12-31 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=1 {'discovery': 1}"
+      "note": "Beacon alerts — 13 programs · 2027-01-01 | Wrote /home/runner/work/beacon/beacon/data/alerts.json | RESULT: PASS · raised=0 active=1 {'discovery': 1}"
     },
     {
       "step": "embed",
       "rc": 0,
-      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (163929 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (144479 bytes) | RESULT: PASS"
+      "note": "Wrote /home/runner/work/beacon/beacon/docs/index.html (163889 bytes) | Wrote /home/runner/work/beacon/beacon/docs/variant-b.html (144439 bytes) | RESULT: PASS"
     },
     {
       "step": "check",
       "rc": 0,
-      "note": "Beacon check — 13 programs, generated 2026-12-31 | Status: closed=2, open=11 | RESULT: PASS"
+      "note": "Beacon check — 13 programs, generated 2027-01-01 | Status: closed=2, open=11 | RESULT: PASS"
     }
   ],
   "summary": {
     "programs_total": 13,
-    "checked": 1,
+    "checked": 2,
     "flips": 0,
     "alerts_active": 1,
     "discovery_candidates": 87
